@@ -5,7 +5,7 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
@@ -206,6 +206,36 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h53si</link>
 <description>2200Z, Dec 4 to 1600Z, Dec 6</description>
 <guid>https://www.contestcalendar.com/?g=00tpjjs0021019</guid>
+</item>
+<item>
+<title>Kalbar Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h6m7y</link>
+<description>0000Z, Dec 5 to 2359Z, Dec 6</description>
+<guid>https://www.contestcalendar.com/?g=00tpjpc0021026</guid>
+</item>
+<item>
+<title>Wake-Up! QRP Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h3tkt</link>
+<description>0600Z-0629Z, Dec 5 and 0630Z-0659Z, Dec 5 and 0700Z-0729Z, Dec 5 and 0730Z-0800Z, Dec 5</description>
+<guid>https://www.contestcalendar.com/?g=00tpk600021013</guid>
+</item>
+<item>
+<title>PRO CW Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h790a</link>
+<description>1200Z, Dec 5 to 1159Z, Dec 6</description>
+<guid>https://www.contestcalendar.com/?g=00tpkmo0021029</guid>
+</item>
+<item>
+<title>INORC Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h66pr</link>
+<description>1400Z, Dec 5 to 1359Z, Dec 6</description>
+<guid>https://www.contestcalendar.com/?g=00tpks80021024</guid>
+</item>
+<item>
+<title>FT Challenge</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5z3i</link>
+<description>1800Z, Dec 5 to 2359Z, Dec 6</description>
+<guid>https://www.contestcalendar.com/?g=00tpl3c0021023</guid>
 </item>
 </channel>
 </rss>
