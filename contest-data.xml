@@ -5,34 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>Worldwide Sideband Activity Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hi6u8</link>
-<description>0100Z-0159Z, Dec 1</description>
-<guid>https://www.contestcalendar.com/?g=00tpcdg0021080</guid>
-</item>
-<item>
-<title>QCX Challenge</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003g7ofo</link>
-<description>0300Z-0400Z, Dec 1</description>
-<guid>https://www.contestcalendar.com/?g=00tpcj00020863</guid>
-</item>
-<item>
-<title>ICWC Medium Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hg9fk</link>
-<description>0300Z-0400Z, Dec 1</description>
-<guid>https://www.contestcalendar.com/?g=00tpcj00021071</guid>
-</item>
-<item>
-<title>Tuesday's Telegraphy Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hq4f8</link>
-<description>1930Z-2030Z, Dec 1</description>
-<guid>https://www.contestcalendar.com/?g=00tpdsu0021117</guid>
-</item>
 <item>
 <title>QRP Fox Hunt</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003gy1eu</link>
@@ -212,6 +188,36 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hfekg</link>
 <description>1900Z-2000Z, Dec 7</description>
 <guid>https://www.contestcalendar.com/?g=00tpovg0021067</guid>
+</item>
+<item>
+<title>ARS Spartan Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h06e3</link>
+<description>0100Z-0300Z, Dec 8</description>
+<guid>https://www.contestcalendar.com/?g=00tppc40020996</guid>
+</item>
+<item>
+<title>Worldwide Sideband Activity Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hiek0</link>
+<description>0100Z-0159Z, Dec 8</description>
+<guid>https://www.contestcalendar.com/?g=00tppc40021081</guid>
+</item>
+<item>
+<title>ICWC Medium Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hgh5c</link>
+<description>0300Z-0400Z, Dec 8</description>
+<guid>https://www.contestcalendar.com/?g=00tppho0021072</guid>
+</item>
+<item>
+<title>DARC CW-Training Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h0ehk</link>
+<description>1800Z-1859Z, Dec 8</description>
+<guid>https://www.contestcalendar.com/?g=00tpqnc0020997</guid>
+</item>
+<item>
+<title>Tuesday's Telegraphy Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hqc50</link>
+<description>1930Z-2030Z, Dec 8</description>
+<guid>https://www.contestcalendar.com/?g=00tpqri0021118</guid>
 </item>
 </channel>
 </rss>
