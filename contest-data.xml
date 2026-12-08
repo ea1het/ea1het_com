@@ -5,34 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>K1USN Slow Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hcty1</link>
-<description>0000Z-0100Z, Dec 7</description>
-<guid>https://www.contestcalendar.com/?g=00tpneo0021055</guid>
-</item>
-<item>
-<title>ICWC Medium Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hejpc</link>
-<description>1300Z-1400Z, Dec 7</description>
-<guid>https://www.contestcalendar.com/?g=00tpoes0021063</guid>
-</item>
-<item>
-<title>OK1WC Memorial (MWC)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hhbzf</link>
-<description>1630Z-1729Z, Dec 7</description>
-<guid>https://www.contestcalendar.com/?g=00tpooi0021076</guid>
-</item>
-<item>
-<title>ICWC Medium Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hfekg</link>
-<description>1900Z-2000Z, Dec 7</description>
-<guid>https://www.contestcalendar.com/?g=00tpovg0021067</guid>
-</item>
 <item>
 <title>ARS Spartan Sprint</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h06e3</link>
@@ -206,6 +182,36 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h8bja</link>
 <description>2000Z-2300Z, Dec 13</description>
 <guid>https://www.contestcalendar.com/?g=00tq0280021034</guid>
+</item>
+<item>
+<title>K1USN Slow Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hd1nt</link>
+<description>0000Z-0100Z, Dec 14</description>
+<guid>https://www.contestcalendar.com/?g=00tq0dc0021056</guid>
+</item>
+<item>
+<title>4 States QRP Group Second Sunday Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003gzyxf</link>
+<description>0100Z-0300Z, Dec 14</description>
+<guid>https://www.contestcalendar.com/?g=00tq0g40020995</guid>
+</item>
+<item>
+<title>ICWC Medium Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003herf4</link>
+<description>1300Z-1400Z, Dec 14</description>
+<guid>https://www.contestcalendar.com/?g=00tq1dg0021064</guid>
+</item>
+<item>
+<title>OK1WC Memorial (MWC)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hhjp7</link>
+<description>1630Z-1729Z, Dec 14</description>
+<guid>https://www.contestcalendar.com/?g=00tq1n60021077</guid>
+</item>
+<item>
+<title>ICWC Medium Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hfma8</link>
+<description>1900Z-2000Z, Dec 14</description>
+<guid>https://www.contestcalendar.com/?g=00tq1u40021068</guid>
 </item>
 </channel>
 </rss>
