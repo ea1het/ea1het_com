@@ -5,64 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>NAQCC CW Sprint</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h0tli</link>
-<description>0130Z-0330Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpr860020999</guid>
-</item>
-<item>
-<title>QRP Fox Hunt</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003gy94m</link>
-<description>0200Z-0330Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpr9k0020987</guid>
-</item>
-<item>
-<title>Phone Weekly Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hjh2p</link>
-<description>0230Z-0300Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpray0021086</guid>
-</item>
-<item>
-<title>A1Club AWT</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hkjqz</link>
-<description>1145Z-1300Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tps0n0021091</guid>
-</item>
-<item>
-<title>CWops Test (CWT)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h8r76</link>
-<description>1300Z-1400Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tps440021036</guid>
-</item>
-<item>
-<title>VHF-UHF FT8 Activity Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h2raa</link>
-<description>1700Z-2100Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpsf80021008</guid>
-</item>
-<item>
-<title>Mini-Test 40</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hlmbr</link>
-<description>1700Z-1759Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpsf80021096</guid>
-</item>
-<item>
-<title>Mini-Test 80</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hmowo</link>
-<description>1800Z-1859Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpsi00021101</guid>
-</item>
-<item>
-<title>CWops Test (CWT)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h9ts2</link>
-<description>1900Z-2000Z, Dec 9</description>
-<guid>https://www.contestcalendar.com/?g=00tpsks0021041</guid>
-</item>
 <item>
 <title>VHF-UHF FT8 Activity Contest-NA</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h3eio</link>
@@ -200,6 +146,60 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hqjus</link>
 <description>1930Z-2030Z, Dec 15</description>
 <guid>https://www.contestcalendar.com/?g=00tq3q60021119</guid>
+</item>
+<item>
+<title>NAQCC CW Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h11ba</link>
+<description>0130Z-0330Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq46u0021000</guid>
+</item>
+<item>
+<title>QRP Fox Hunt</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003gygue</link>
+<description>0200Z-0330Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq4880020988</guid>
+</item>
+<item>
+<title>Phone Weekly Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hjosh</link>
+<description>0230Z-0300Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq49m0021087</guid>
+</item>
+<item>
+<title>A1Club AWT</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hkrgr</link>
+<description>1145Z-1300Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq4zb0021092</guid>
+</item>
+<item>
+<title>CWops Test (CWT)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h8ywy</link>
+<description>1300Z-1400Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq52s0021037</guid>
+</item>
+<item>
+<title>VHF-UHF FT8 Activity Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h2z02</link>
+<description>1700Z-2100Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq5dw0021009</guid>
+</item>
+<item>
+<title>Mini-Test 40</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hlu1j</link>
+<description>1700Z-1759Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq5dw0021097</guid>
+</item>
+<item>
+<title>Mini-Test 80</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hmwmg</link>
+<description>1800Z-1859Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq5go0021102</guid>
+</item>
+<item>
+<title>CWops Test (CWT)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ha1hu</link>
+<description>1900Z-2000Z, Dec 16</description>
+<guid>https://www.contestcalendar.com/?g=00tq5jg0021042</guid>
 </item>
 </channel>
 </rss>
