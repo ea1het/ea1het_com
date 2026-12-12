@@ -5,40 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>NCCC FT4 Sprint</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003homdh</link>
-<description>0100Z-0130Z, Dec 11</description>
-<guid>https://www.contestcalendar.com/?g=00tpuw40021110</guid>
-</item>
-<item>
-<title>Weekly RTTY Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hph8x</link>
-<description>0145Z-0215Z, Dec 11</description>
-<guid>https://www.contestcalendar.com/?g=00tpuy70021114</guid>
-</item>
-<item>
-<title>QRP Fox Hunt</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003gzjfa</link>
-<description>0200Z-0330Z, Dec 11</description>
-<guid>https://www.contestcalendar.com/?g=00tpuyw0020993</guid>
-</item>
-<item>
-<title>NCCC Sprint</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hnqz0</link>
-<description>0230Z-0300Z, Dec 11</description>
-<guid>https://www.contestcalendar.com/?g=00tpv0a0021106</guid>
-</item>
-<item>
-<title>K1USN Slow Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hdwix</link>
-<description>2000Z-2100Z, Dec 11</description>
-<guid>https://www.contestcalendar.com/?g=00tpwcw0021060</guid>
-</item>
 <item>
 <title>ARRL 10-Meter Contest</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h4w2v</link>
@@ -212,6 +182,48 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h1h0p</link>
 <description>1900Z-2000Z, Dec 17</description>
 <guid>https://www.contestcalendar.com/?g=00tq7e40021002</guid>
+</item>
+<item>
+<title>NCCC FT4 Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hou39</link>
+<description>0100Z-0130Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq7us0021111</guid>
+</item>
+<item>
+<title>Weekly RTTY Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hpoyp</link>
+<description>0145Z-0215Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq7wv0021115</guid>
+</item>
+<item>
+<title>QRP Fox Hunt</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ilu6u</link>
+<description>0200Z-0330Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq7xk0021265</guid>
+</item>
+<item>
+<title>NCCC Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hnyos</link>
+<description>0230Z-0300Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq7yy0021107</guid>
+</item>
+<item>
+<title>AGB-Party Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h4gu5</link>
+<description>1600Z-1700Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq90g0021016</guid>
+</item>
+<item>
+<title>Russian 160-Meter DX Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003jm1yi</link>
+<description>1800Z-2059Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq9600021434</guid>
+</item>
+<item>
+<title>K1USN Slow Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003he48p</link>
+<description>2000Z-2100Z, Dec 18</description>
+<guid>https://www.contestcalendar.com/?g=00tq9bk0021061</guid>
 </item>
 </channel>
 </rss>
