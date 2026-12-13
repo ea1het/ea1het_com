@@ -5,7 +5,7 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
@@ -224,6 +224,24 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003he48p</link>
 <description>2000Z-2100Z, Dec 18</description>
 <guid>https://www.contestcalendar.com/?g=00tq9bk0021061</guid>
+</item>
+<item>
+<title>Feld Hell Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h0lxw</link>
+<description>0000Z-2359Z, Dec 19</description>
+<guid>https://www.contestcalendar.com/?g=00tq9mo0020998</guid>
+</item>
+<item>
+<title>OK DX RTTY Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h6tj0</link>
+<description>0000Z-2400Z, Dec 19</description>
+<guid>https://www.contestcalendar.com/?g=00tq9mo0021027</guid>
+</item>
+<item>
+<title>9A DX Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5j8e</link>
+<description>1400Z, Dec 19 to 1400Z, Dec 20</description>
+<guid>https://www.contestcalendar.com/?g=00tqapk0021021</guid>
 </item>
 </channel>
 </rss>
