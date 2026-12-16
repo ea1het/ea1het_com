@@ -5,28 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>Worldwide Sideband Activity Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003him9s</link>
-<description>0100Z-0159Z, Dec 15</description>
-<guid>https://www.contestcalendar.com/?g=00tq2as0021082</guid>
-</item>
-<item>
-<title>ICWC Medium Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hgov4</link>
-<description>0300Z-0400Z, Dec 15</description>
-<guid>https://www.contestcalendar.com/?g=00tq2gc0021073</guid>
-</item>
-<item>
-<title>Tuesday's Telegraphy Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hqjus</link>
-<description>1930Z-2030Z, Dec 15</description>
-<guid>https://www.contestcalendar.com/?g=00tq3q60021119</guid>
-</item>
 <item>
 <title>NAQCC CW Sprint</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h11ba</link>
@@ -206,6 +188,24 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hfu00</link>
 <description>1900Z-2000Z, Dec 21</description>
 <guid>https://www.contestcalendar.com/?g=00tqess0021069</guid>
+</item>
+<item>
+<title>Worldwide Sideband Activity Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hitzk</link>
+<description>0100Z-0159Z, Dec 22</description>
+<guid>https://www.contestcalendar.com/?g=00tqf9g0021083</guid>
+</item>
+<item>
+<title>ICWC Medium Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hgwkw</link>
+<description>0300Z-0400Z, Dec 22</description>
+<guid>https://www.contestcalendar.com/?g=00tqff00021074</guid>
+</item>
+<item>
+<title>Tuesday's Telegraphy Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hqrkk</link>
+<description>1930Z-2030Z, Dec 22</description>
+<guid>https://www.contestcalendar.com/?g=00tqgou0021120</guid>
 </item>
 </channel>
 </rss>
