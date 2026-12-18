@@ -5,39 +5,15 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>VHF-UHF FT8 Activity Contest-NA</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h3m8g</link>
-<description>0000Z-0500Z, Dec 17</description>
-<guid>https://www.contestcalendar.com/?g=00tq5xc0021012</guid>
-</item>
 <item>
 <title>Walk for the Bacon QRP Contest</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h49bf</link>
 <description>0000Z-0100Z, Dec 17 and 0200Z-0300Z, Dec 18</description>
 <guid>https://www.contestcalendar.com/?g=00tq5xc0021015</guid>
-</item>
-<item>
-<title>CWops Test (CWT)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hb42q</link>
-<description>0300Z-0400Z, Dec 17</description>
-<guid>https://www.contestcalendar.com/?g=00tq65o0021047</guid>
-</item>
-<item>
-<title>CWops Test (CWT)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hc6nm</link>
-<description>0700Z-0800Z, Dec 17</description>
-<guid>https://www.contestcalendar.com/?g=00tq6gs0021052</guid>
-</item>
-<item>
-<title>NTC QSO Party</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h1h0p</link>
-<description>1900Z-2000Z, Dec 17</description>
-<guid>https://www.contestcalendar.com/?g=00tq7e40021002</guid>
 </item>
 <item>
 <title>NCCC FT4 Sprint</title>
@@ -200,6 +176,18 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ha97m</link>
 <description>1900Z-2000Z, Dec 23</description>
 <guid>https://www.contestcalendar.com/?g=00tqii40021043</guid>
+</item>
+<item>
+<title>CWops Test (CWT)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbbsi</link>
+<description>0300Z-0400Z, Dec 24</description>
+<guid>https://www.contestcalendar.com/?g=00tqj4c0021048</guid>
+</item>
+<item>
+<title>CWops Test (CWT)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hcede</link>
+<description>0700Z-0800Z, Dec 24</description>
+<guid>https://www.contestcalendar.com/?g=00tqjfg0021053</guid>
 </item>
 </channel>
 </rss>
