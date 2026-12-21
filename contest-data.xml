@@ -5,22 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>9A DX Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5j8e</link>
-<description>1400Z, Dec 19 to 1400Z, Dec 20</description>
-<guid>https://www.contestcalendar.com/?g=00tqapk0021021</guid>
-</item>
-<item>
-<title>ARRL Rookie Roundup, CW</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5bqu</link>
-<description>1800Z-2359Z, Dec 20</description>
-<guid>https://www.contestcalendar.com/?g=00tqcvc0021020</guid>
-</item>
 <item>
 <title>Run for the Bacon QRP Contest</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h1ohd</link>
@@ -170,6 +158,18 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7191</link>
 <description>1500Z, Dec 26 to 1500Z, Dec 27</description>
 <guid>https://www.contestcalendar.com/?g=00tqnr00021028</guid>
+</item>
+<item>
+<title>RAC Winter Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003dhxkt</link>
+<description>0000Z-2359Z, Dec 27</description>
+<guid>https://www.contestcalendar.com/?g=00tqog00020407</guid>
+</item>
+<item>
+<title>RAEM Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7goh</link>
+<description>0000Z-1159Z, Dec 27</description>
+<guid>https://www.contestcalendar.com/?g=00tqog00021030</guid>
 </item>
 </channel>
 </rss>
