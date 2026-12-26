@@ -5,34 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>NCCC FT4 Sprint</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hp1t1</link>
-<description>0100Z-0130Z, Dec 25</description>
-<guid>https://www.contestcalendar.com/?g=00tqktg0021112</guid>
-</item>
-<item>
-<title>Weekly RTTY Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hpwoh</link>
-<description>0145Z-0215Z, Dec 25</description>
-<guid>https://www.contestcalendar.com/?g=00tqkvj0021116</guid>
-</item>
-<item>
-<title>NCCC Sprint</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ho6ek</link>
-<description>0230Z-0300Z, Dec 25</description>
-<guid>https://www.contestcalendar.com/?g=00tqkxm0021108</guid>
-</item>
-<item>
-<title>K1USN Slow Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hebyh</link>
-<description>2000Z-2100Z, Dec 25</description>
-<guid>https://www.contestcalendar.com/?g=00tqma80021062</guid>
-</item>
 <item>
 <title>DARC Christmas Contest</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5qya</link>
@@ -182,6 +158,60 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003io74w</link>
 <description>0900Z-2359Z, Dec 31</description>
 <guid>https://www.contestcalendar.com/?g=00tqwjo0021276</guid>
+</item>
+<item>
+<title>AGB New Year Snowball Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hxm8i</link>
+<description>0000Z-0100Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqxpc0021152</guid>
+</item>
+<item>
+<title>NCCC FT4 Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003iiuc5</link>
+<description>0100Z-0130Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqxs40021251</guid>
+</item>
+<item>
+<title>Weekly RTTY Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ijwxd</link>
+<description>0145Z-0215Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqxu70021256</guid>
+</item>
+<item>
+<title>NCCC Sprint</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ihr7w</link>
+<description>0230Z-0300Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqxwa0021246</guid>
+</item>
+<item>
+<title>SARTG New Year RTTY Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i1gxf</link>
+<description>0800Z-1100Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqybk0021170</guid>
+</item>
+<item>
+<title>AGCW Happy New Year Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hxtr8</link>
+<description>0900Z-1200Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqyec0021153</guid>
+</item>
+<item>
+<title>AGCW VHF/UHF Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hy1h2</link>
+<description>1400Z-1700Z, Jan 1 (144) and 1700Z-1800Z, Jan 1 (432)</description>
+<guid>https://www.contestcalendar.com/?g=00tqys80021154</guid>
+</item>
+<item>
+<title>IRTS 80m Counties Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i3mic</link>
+<description>1700Z-1800Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqz0k0021180</guid>
+</item>
+<item>
+<title>K1USN Slow Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i8zcp</link>
+<description>2000Z-2100Z, Jan 1</description>
+<guid>https://www.contestcalendar.com/?g=00tqz8w0021205</guid>
 </item>
 </channel>
 </rss>
