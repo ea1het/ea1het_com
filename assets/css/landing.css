@@ -111,7 +111,7 @@ nav.site-nav {
   line-height: 1;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
   .nav-links { display: none; }
   .nav-links.mobile-open {
     display: flex;

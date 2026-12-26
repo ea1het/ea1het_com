@@ -137,7 +137,7 @@ nav.site-nav .nav-ham {
   padding: 0 !important;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
   nav.site-nav .nav-links:not(.mobile-open) { display: none !important; }
   nav.site-nav .nav-ham { display: block !important; }
   nav.site-nav .nav-links.mobile-open {

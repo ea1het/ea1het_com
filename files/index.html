@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Files | EA1HET Amateur Radio</title>
+  <link rel="canonical" href="https://ea1het.com/files/" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
+  <link rel="stylesheet" href="/assets/css/landing.css" />
+  <link rel="stylesheet" href="/assets/css/toolbox.css" />
+  <link rel="stylesheet" href="/assets/css/files.css" />
+  <script defer src="/assets/js/vendor/markdown-it.min.js"></script>
+  <script defer src="/assets/js/files.js"></script>
+</head>
+<body>
+<nav class="site-nav">
+  <a href="/" class="nav-logo">
+    <span class="r">EA</span><span class="y">1H</span><span class="r">ET</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#live-dx">Live DX</a></li>
+    <li><a href="/#propagation">Propagation</a></li>
+    <li><a href="/#outdoordx">OutdoorDX</a></li>
+    <li><a href="/#tools">Toolbox</a></li>
+    <li><a href="/notebook/">Notebook</a></li>
+    <li><a href="/files/" aria-current="page">Files</a></li>
+    <li><a href="/notebook/#/notebook/contact">Contact</a></li>
+  </ul>
+  <button class="nav-ham" aria-label="Menu" aria-expanded="false">☰</button>
+</nav>
+<main>
+  <header class="tools-page-header">
+    <div class="container">
+      <span class="label">EA1HET · Amateur Radio</span>
+      <h1>Files</h1>
+      <p>Preview documents and images or download a copy.</p>
+    </div>
+  </header>
+  <div class="container directory">
+    <p id="status" role="status">Loading files…</p>
+    <ul id="files"></ul>
+  </div>
+</main>
+<dialog aria-labelledby="filename">
+  <header>
+    <h2 id="filename"></h2>
+    <a id="download" download>Download</a>
+    <form method="dialog"><button aria-label="Close preview" autofocus>×</button></form>
+  </header>
+  <article id="preview"></article>
+</dialog>
+</body>
+</html>
