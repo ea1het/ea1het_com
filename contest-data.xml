@@ -5,16 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>DARC Christmas Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5qya</link>
-<description>0830Z-1059Z, Dec 26</description>
-<guid>https://www.contestcalendar.com/?g=00tqn8y0021022</guid>
-</item>
 <item>
 <title>Stew Perry Topband Challenge</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7oe7</link>
@@ -212,6 +206,54 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i8zcp</link>
 <description>2000Z-2100Z, Jan 1</description>
 <guid>https://www.contestcalendar.com/?g=00tqz8w0021205</guid>
+</item>
+<item>
+<title>PODXS 070 Club PSKFest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i0ttn</link>
+<description>0000Z-2400Z, Jan 2</description>
+<guid>https://www.contestcalendar.com/?g=00tqzk00021167</guid>
+</item>
+<item>
+<title>Marconi Club ARI Loano QSO Party Day</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hrenq</link>
+<description>0700Z-2100Z, Jan 2</description>
+<guid>https://www.contestcalendar.com/?g=00tr03g0021123</guid>
+</item>
+<item>
+<title>WW PMC Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i2bzr</link>
+<description>1200Z, Jan 2 to 1200Z, Jan 3</description>
+<guid>https://www.contestcalendar.com/?g=00tr0hc0021174</guid>
+</item>
+<item>
+<title>FT4 Field Day</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003inrud</link>
+<description>1200Z, Jan 2 to 1200Z, Jan 3</description>
+<guid>https://www.contestcalendar.com/?g=00tr0hc0021274</guid>
+</item>
+<item>
+<title>RSGB AFS Contest, CW</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hwz7n</link>
+<description>1300Z-1700Z, Jan 2</description>
+<guid>https://www.contestcalendar.com/?g=00tr0k40021149</guid>
+</item>
+<item>
+<title>ARRL Kids Day</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hygww</link>
+<description>1800Z-2359Z, Jan 2</description>
+<guid>https://www.contestcalendar.com/?g=00tr0y00021156</guid>
+</item>
+<item>
+<title>ARRL RTTY Roundup</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hyomh</link>
+<description>1800Z, Jan 2 to 2400Z, Jan 3</description>
+<guid>https://www.contestcalendar.com/?g=00tr0y00021157</guid>
+</item>
+<item>
+<title>EUCW 160m Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hzjhn</link>
+<description>2000Z-2300Z, Jan 2 and 0400Z-0700Z, Jan 3</description>
+<guid>https://www.contestcalendar.com/?g=00tr13k0021161</guid>
 </item>
 </channel>
 </rss>
