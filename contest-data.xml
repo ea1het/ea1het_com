@@ -5,52 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>K1USN Slow Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hdh3d</link>
-<description>0000Z-0100Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqqao0021058</guid>
-</item>
-<item>
-<title>YOTA Contest</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=0038xrgo</link>
-<description>1000Z-2159Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqr2g0019641</guid>
-</item>
-<item>
-<title>QCX Challenge</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ht4c4</link>
-<description>1300Z-1400Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqras0021131</guid>
-</item>
-<item>
-<title>ICWC Medium Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hf6uo</link>
-<description>1300Z-1400Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqras0021066</guid>
-</item>
-<item>
-<title>OK1WC Memorial (MWC)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hhz4r</link>
-<description>1630Z-1729Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqrki0021079</guid>
-</item>
-<item>
-<title>QCX Challenge</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003htc1w</link>
-<description>1900Z-2000Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqrrg0021132</guid>
-</item>
-<item>
-<title>ICWC Medium Speed Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hg1ps</link>
-<description>1900Z-2000Z, Dec 28</description>
-<guid>https://www.contestcalendar.com/?g=00tqrrg0021070</guid>
-</item>
 <item>
 <title>Worldwide Sideband Activity Contest</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hj1pc</link>
@@ -232,10 +190,28 @@
 <guid>https://www.contestcalendar.com/?g=00tr13k0021161</guid>
 </item>
 <item>
-<title>FOC Old School Classic 1960s QSO Party</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i3esz</link>
-<description>1200Z, Jan 3 to 1200Z, Jan 4</description>
-<guid>https://www.contestcalendar.com/?g=00tr2c00021179</guid>
+<title>K1USN Slow Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i84hl</link>
+<description>0000Z-0100Z, Jan 4</description>
+<guid>https://www.contestcalendar.com/?g=00tr39c0021201</guid>
+</item>
+<item>
+<title>ICWC Medium Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ia1yo</link>
+<description>1300Z-1400Z, Jan 4</description>
+<guid>https://www.contestcalendar.com/?g=00tr49g0021210</guid>
+</item>
+<item>
+<title>OK1WC Memorial (MWC)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003icmiz</link>
+<description>1630Z-1729Z, Jan 4</description>
+<guid>https://www.contestcalendar.com/?g=00tr4j60021222</guid>
+</item>
+<item>
+<title>ICWC Medium Speed Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003iawts</link>
+<description>1900Z-2000Z, Jan 4</description>
+<guid>https://www.contestcalendar.com/?g=00tr4q40021214</guid>
 </item>
 </channel>
 </rss>
