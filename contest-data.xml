@@ -5,46 +5,10 @@
 <link>https://www.contestcalendar.com</link>
 <description>Calendar of ham radio contests</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
 <managingEditor>bhorn@hornucopia.com (Bruce Horn)</managingEditor>
 <copyright>2026 Bruce Horn, WA7BNM, All Rights Reserved</copyright>
 <atom:link href="https://www.contestcalendar.com/calendar.rss" rel="self" type="application/rss+xml" />
-<item>
-<title>Phone Weekly Test</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hk481</link>
-<description>0230Z-0300Z, Dec 30</description>
-<guid>https://www.contestcalendar.com/?g=00tqu6y0021089</guid>
-</item>
-<item>
-<title>A1Club AWT</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hl6wb</link>
-<description>1145Z-1300Z, Dec 30</description>
-<guid>https://www.contestcalendar.com/?g=00tquwn0021094</guid>
-</item>
-<item>
-<title>CWops Test (CWT)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003h9eci</link>
-<description>1300Z-1400Z, Dec 30</description>
-<guid>https://www.contestcalendar.com/?g=00tqv040021039</guid>
-</item>
-<item>
-<title>Mini-Test 40</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hm9h3</link>
-<description>1700Z-1759Z, Dec 30</description>
-<guid>https://www.contestcalendar.com/?g=00tqvb80021099</guid>
-</item>
-<item>
-<title>Mini-Test 80</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hnc20</link>
-<description>1800Z-1859Z, Dec 30</description>
-<guid>https://www.contestcalendar.com/?g=00tqve00021104</guid>
-</item>
-<item>
-<title>CWops Test (CWT)</title>
-<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hagxe</link>
-<description>1900Z-2000Z, Dec 30</description>
-<guid>https://www.contestcalendar.com/?g=00tqvgs0021044</guid>
-</item>
 <item>
 <title>CWops Test (CWT)</title>
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbjia</link>
@@ -212,6 +176,60 @@
 <link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ikzj8</link>
 <description>1930Z-2030Z, Jan 5</description>
 <guid>https://www.contestcalendar.com/?g=00tr6m60021261</guid>
+</item>
+<item>
+<title>QRP Fox Hunt</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003im9me</link>
+<description>0200Z-0330Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr7480021267</guid>
+</item>
+<item>
+<title>Phone Weekly Test</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003iec6p</link>
+<description>0230Z-0300Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr75m0021230</guid>
+</item>
+<item>
+<title>A1Club AWT</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003if757</link>
+<description>1145Z-1300Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr7vb0021234</guid>
+</item>
+<item>
+<title>CWops Test (CWT)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i4ow2</link>
+<description>1300Z-1400Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr7ys0021185</guid>
+</item>
+<item>
+<title>VHF-UHF FT8 Activity Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003hv9iq</link>
+<description>1700Z-2100Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr89w0021141</guid>
+</item>
+<item>
+<title>Mini-Test 40</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003ig207</link>
+<description>1700Z-1759Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr89w0021238</guid>
+</item>
+<item>
+<title>Mini-Test 80</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003igwvc</link>
+<description>1800Z-1859Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr8co0021242</guid>
+</item>
+<item>
+<title>CWops Test (CWT)</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i5jr6</link>
+<description>1900Z-2000Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr8fg0021189</guid>
+</item>
+<item>
+<title>UKEICC 80m Contest</title>
+<link>https://www.contestcalendar.com/weeklycontdetails.php?ref=003i49iv</link>
+<description>2000Z-2100Z, Jan 6</description>
+<guid>https://www.contestcalendar.com/?g=00tr8i80021183</guid>
 </item>
 </channel>
 </rss>
